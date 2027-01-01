@@ -1,9 +1,8 @@
 """
 FastAPI backend for the NSE multi-strategy screener.
 
-Strategy logic and data download are shared with the Streamlit app in
-../streamlit_scanner (strategies.py, near_52w_high.py) - add a strategy there
-and it appears in both UIs.
+Strategy logic and data download live in ../core (strategies.py, near_52w_high.py,
+data_providers.py) - add a strategy there and it appears in the app.
 
 Run:  python main.py        (http://localhost:8000)
 """
@@ -27,7 +26,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 HERE = Path(__file__).resolve().parent
-SHARED = HERE.parent / "streamlit_scanner"
+SHARED = HERE.parent / "core"
 sys.path.insert(0, str(SHARED))
 
 import near_52w_high as core  # noqa: E402

@@ -30,9 +30,9 @@ Thumbs.db
 .env.local
 .vscode/
 .idea/
-# Screener cache/output
-screener/.cache/
-screener/output/
+# Screener cache/output (written next to core/near_52w_high.py)
+screener/core/.cache/
+screener/core/output/
 
 # Screener runtime data (trading state, logs, API spec cache)
 screener/app1/data/

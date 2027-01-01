@@ -25,7 +25,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "streamlit_scanner"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "core"))
 import data_providers as dp  # noqa: E402  (shared with the screener)
 
 log = logging.getLogger("screener.backtest")
